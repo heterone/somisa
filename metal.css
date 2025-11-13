@@ -283,3 +283,64 @@ body {
 }
 
 
+/* ===== Responsive general ===== */
+@media (max-width: 992px) {
+  header div {
+    display: block;
+    text-align: center;
+    margin: 10px 0;
+  }
+  header img {
+    height: 60px; /* reduce tamaño de logos */
+  }
+  header h1 {
+    font-size: 1.8rem;
+  }
+  header p {
+    font-size: 14px;
+  }
+  .carousel-item img {
+    height: 400px; /* reduce altura del carrusel */
+  }
+  .lema {
+    font-size: 1rem;
+    padding: 20px 10px;
+    width: 90%;
+  }
+  .bloque-impacto {
+    padding: 20px;
+    width: 95%;
+  }
+}
+
+/* Para pantallas más pequeñas (celulares) */
+@media (max-width: 600px) {
+  body {
+    padding: 15px;
+  }
+  h1 {
+    font-size: 1.5rem;
+  }
+  h2 {
+    font-size: 1.2rem;
+  }
+  h3 {
+    font-size: 1.1rem;
+  }
+  p {
+    font-size: 0.95rem;
+  }
+  .carousel-item img {
+    height: 300px;
+  }
+  .tarjeta {
+    width: 100% !important; /* tarjetas ocupan todo el ancho */
+  }
+  .imagen-bloque {
+    width: 100% !important;
+  }
+  .footer {
+    flex-direction: column;
+    gap: 15px;
+  }
+}
